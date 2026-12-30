@@ -1,6 +1,9 @@
-5. Każdy może zapostować ogłoszenie na temat twórczości. To odpowiedni sposób postowania ofert sprzedaży rękodzieł bądź komiszy powiązanych z Reksiem. Ogłosić można też konkurs lub inne wydarzenie związane z twórczością (które może się odbywać w wątku pod ogłoszeniem lub w <#1389709259708563556>). Ogłoszenia mogą dotyczyć również aktualizacji projektów na <#1267124105308536862>. W wątkach utworzonych pod ogłoszeniami <@&1414295576878649374> lub <@&1471120358244356259> (opiekun kanału) pinguje rolę <@&1470794783168663695>, którą każdy może wybrać w <#909039228904689675>, aby żadne ogłoszenia o twórczości go nie ominęły. Możesz też spingować tę rolę samodzielnie w swoim ogłoszeniu lub pytając o informację zwrotną na temat swojego działa. 
-6. Postowanie ogłoszeń lub twórczości literackiej wymaga dołączenia załącznika/linku (by bot nie usunął wiadomości). Rozwiązaniem specyficznym dla twórczości literackiej jest dołączenie jej jako pliku tekstowego. Rozwiązaniem pasującym do obu przypadków jest natomiast dołączenie (w postaci linku lub pliku) własnej grafiki promocyjnej albo jednego z poniższych banerów autorstwa <@428544684076433409>:
-   - opowiadanie https://raw.githubusercontent.com/PrzygodyReksiaDiscord/webhooks/main/images/Opowiadanie_by_swerszcz.png
-   - ogłoszenie https://raw.githubusercontent.com/PrzygodyReksiaDiscord/webhooks/main/images/Ogloszenie_by_swerszcz.png
+7. Bezpośrednio na kanale można wstawiać tylko twórczość. Komentarze do twórczości powinny być zamieszczane w wątkach utworzonych pod nimi.
+   - Za tworzenie wątków na kanale odpowiada bot <@204255221017214977>. Tworzy je automatycznie pod każdą nową wiadomością zawierającą załącznik lub link. Pozostałe wiadomości (włączając "Dodaj opcjonalną wiadomość" przy "Przekaż dalej") usuwa i umieszcza na 24 godziny w <# 1469388904514977997>. Przez ten czas treść można skopiować i uzupełnić o załącznik/link lub umieścić w odpowiednim wątku.
+   - Aby uniknąć automatycznego usunięcia twórczości literackiej, należy umieścić ją w pliku tekstowym lub dołączyć (w postaci linku lub pliku) własną grafikę promocyjną albo poniższy baner autorstwa <@428544684076433409>: https://raw.githubusercontent.com/PrzygodyReksiaDiscord/webhooks/main/images/Opowiadanie_by_swerszcz.png
+   - Jeśli brak wątku utworzonego przez bota (np. bot nie działa), wątek należy utworzyć samodzielnie. Może tego dokonać każdy użytkownik. 
+   - Sugerowany schemat nazwy wątku to: `<autor wiadomości> <rok-miesiąc-dzień> <godzina:minuta> dyskusja.`
+8. Opiekunowie kanału mają rolę: <@1471120358244356259>.
+9. Wstawiający mogą pingować rolę <@1470794783168663695> z prośbą o informację zwrotną na temat wstawianych dzieł. Nie należy tej możliwości nadużywać. 
 
--# Ostatnia aktualizacja: 2026-09-16 22:44
+-# Ostatnia aktualizacja: 2026-12-31 22:44
