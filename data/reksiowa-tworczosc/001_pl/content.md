@@ -7,3 +7,7 @@
 2. Obowiązuje zakaz postowania prac stanowiących niewielką przeróbkę cudzej twórczości lub wygenerowanych w większości z użyciem AI.
 3. Jeśli wstawiane dzieło nie jest autorstwa postującego, należy to zaznaczyć w opisie (jeśli możliwe, ze wskazaniem autora). Obowiązkowe jest również wskazanie zakresu użycia AI, jeśli zostało wykorzystane w procesie twórczym. 
 4. Nie powielamy postów – trzeba upewnić się przed wstawieniem pracy, czy już jej nie ma na kanale. Wykryte duplikaty będą usuwane dla zachowania porządku. 
+5. Dozwolone jest wstawianie dzieł o tematyce zahaczającej o tzw. światopogląd (np. tematyka orientacji seksualnej, religii, tożsamości). 
+   - Dyskusje na te tematy muszą być przenoszone na⁠⁠⁠ <#909046538091778048> (dostęp do kanału: <#909039228904689675>).
+   - Prace nawiązujące do polityki (zwłaszcza polskiej) zawsze wstawiamy na⁠⁠⁠ <#909046538091778048>. 
+6. Administracja zastrzega sobie prawo do usuwania czy przenoszenia niektórych treści na <#909046538091778048>, jeśli według jej subiektywnej oceny łamią zasadę dobrego smaku w przedstawianiu m.in. brutalnej przemocy, erotyki, stosowania niebezpiecznych substancji lub jeśli z innych powodów budzą wiele skrajnych emocji, szkodząc dobru całego serwera. 
