@@ -1,1 +1,1 @@
-🍷 Czerwony Młynek 💃
+🌟 Układ Kurana 🚀
