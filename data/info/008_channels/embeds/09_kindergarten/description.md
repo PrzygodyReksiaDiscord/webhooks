@@ -1,4 +1,4 @@
-Various server games, entertainment and tracking server level. To express your willingness to participate in some of the games you can react to [this message](<https://discord.com/channels/822931925618524240/909039228904689675/1268861215908565096>).
+Various server games, memes, spam and tracking server level. To express your willingness to participate in some of the games you can react to [this message](<https://discord.com/channels/822931925618524240/909039228904689675/1268861215908565096>).
 - Memes - related to Reksio: <#909046442264522763> and unrelated to him: <#909046456902647858>
 - Discussions about server game shows (held mostly on <#1165597991168655421>): <#981501885678764072>
 - A catch-all channel for fun activities: <#1389709259708563556>
