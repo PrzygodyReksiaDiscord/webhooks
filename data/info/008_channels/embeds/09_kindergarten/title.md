@@ -1,1 +1,1 @@
-🐶 Przedszkole Reksia 🍼 (The kindergarten of Reksio)
+🍷 Czerwony Młynek 💃 (Red Mill)
