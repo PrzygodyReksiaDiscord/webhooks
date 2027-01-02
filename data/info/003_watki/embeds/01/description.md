@@ -1,6 +1,6 @@
 <#1588901788742848622> - opieka nad reksiowymi encyklopediami, historia fandomu.
 <#1399002875555745906> - speedruny Przygód Reksia i innych gier Aidem Media.
-<#1442581402569670778> - nasze poziomy "mumionków".
+<#1442581402569670778> - dzielenie się autorskimi poziomami do minigier z Przygód Reksia (zwłaszcza z edytora "mumionków").
 <#924724434697351238> - dzielenie się zdjęciami, skanami i opisami posiadanych gier AM.
 <#1415121141885829212> - oferty kupna i sprzedaży płyt z grami Aidem Media.
 <#1178965171587272724> - rozmowy o grach Aidem Media spoza serii "Przygody Reksia".
