@@ -1,6 +1,6 @@
 <#1588901788742848622> (Encyclopedias) - maintaining the "Reksio" encyclopedias, history of the fandom.
 <#1399002875555745906> (Reksio Speedruns) - speedruns of the Adventures of Reksio and other Aidem Media games.
-<#1442581402569670778> (Superhero and Captain Nemo - fan-made levels) - our levels for the "mummins" minigame. 
+<#1442581402569670778> (Our Levels) - sharing custom-made levels for minigames from the Adventures of Reksio series (especially those created using the "Mummins" editor).
 <#924724434697351238> (Collections) - sharing photos, scans and descriptions of your AM games.
 <#1415121141885829212> (CDs for sale) - buying and selling Aidem Media games.
 <#1178965171587272724> (Aidem Media games) - conversations about Aidem Media games aside from "The Adventures of Reksio" series.
